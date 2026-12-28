@@ -17,7 +17,7 @@
 
 ### 👨‍💻 Sobre mim
 
-- 📊 **Analista de Dados Júnior** na **Enel Brasil** (Célula de Inteligência), atuando com pipelines analíticos (ETL), automação de processos, dashboards em Power BI e modelos de Machine Learning em produção para operações de campo.
+- 📊 **Analista de Dados Júnior** na **Enel Brasil**, atuando com pipelines analíticos (ETL), automação de processos, dashboards em Power BI e modelos de Machine Learning em produção para operações de campo.
 - 🏢 Experiência anterior em **Desenvolvimento de TI com foco em Dados** na **M. Dias Branco** e liderança de operação orientada a dados em **E-commerce** (Dourados Musical).
 - 🎓 Graduando em **Ciências da Computação** (Estácio) e formado em **Ciência de Dados** (Escola DNC).
 - 🎯 Foco em transformar grandes volumes de dados em previsões, métricas confiáveis e recomendações acionáveis para o negócio.
