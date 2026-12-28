@@ -70,10 +70,9 @@
 
 ### 📈 GitHub Stats
 
-<div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=CaioEnzo23&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=118DFF&icon_color=00E096" alt="GitHub Stats"/>
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CaioEnzo23&layout=compact&langs_count=7&theme=dark&hide_border=true&bg_color=0d1117&title_color=118DFF" alt="Top Languages"/>
-</div>
+<p align="center">
+  <img height="175" src="https://streak-stats.demolab.com/?user=CaioEnzo23&theme=dark&hide_border=true&background=0D1117&ring=118DFF&fire=00E096&currStreakLabel=118DFF&sideLabels=FFFFFF&dates=8B949E" alt="GitHub Streak"/>
+</p>
 
 ---
 
